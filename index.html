@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SPORTX | Sports Hub</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">SPORT<span>X</span></a>
+  <nav><a href="#matches">Matches</a><a href="#predictions">Predictions</a><a href="#leaderboard">Leaderboard</a></nav>
+  <div class="user-pill">Demo points: <b id="points">1,000</b></div>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">YOUR DAILY SPORTS HUB</p><h1>Follow the game.<br><span>Make your call.</span></h1>
+    <p class="sub">Explore demo fixtures, follow scores and make predictions using virtual points only.</p>
+    <a class="primary" href="#matches">Explore matches</a></div>
+    <div class="hero-card"><div class="live-line"><span class="dot"></span> FEATURED DEMO</div><div class="teams"><div><div class="crest">MC</div><b>Man City</b></div><strong>2 : 1</strong><div><div class="crest">AR</div><b>Arsenal</b></div></div><p class="muted">Illustrative score • Not live data</p></div>
+  </section>
+  <section class="section" id="matches">
+    <div class="section-head"><div><p class="eyebrow">SPORTS CENTER</p><h2>Upcoming matches</h2></div>
+      <div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Football">Football</button><button class="filter" data-filter="Cricket">Cricket</button><button class="filter" data-filter="Tennis">Tennis</button></div>
+    </div>
+    <div id="match-list" class="match-grid"></div>
+  </section>
+  <section class="section split" id="predictions">
+    <div><p class="eyebrow">YOUR PICKS</p><h2>Prediction history</h2><p class="muted">Predictions use no cash, deposits, withdrawals, or redeemable value.</p></div>
+    <div id="prediction-list" class="history-card">No predictions yet. Choose a demo match above.</div>
+  </section>
+  <section class="section" id="leaderboard"><p class="eyebrow">COMMUNITY</p><h2>Leaderboard</h2><div class="history-card"><div class="leader"><span>1</span><b>SPORTX Demo Player</b><strong>1,000 pts</strong></div><div class="leader"><span>2</span><b>Alex</b><strong>850 pts</strong></div><div class="leader"><span>3</span><b>Sam</b><strong>720 pts</strong></div></div></section>
+  <section class="section admin" id="admin">
+    <div class="section-head"><div><p class="eyebrow">CONTROL CENTER</p><h2>Admin dashboard</h2></div><span class="tag">LOCAL DEMO</span></div>
+    <div class="admin-grid"><div class="stat"><span>Total demo matches</span><b id="total-matches">0</b></div><div class="stat"><span>Predictions made</span><b id="total-picks">0</b></div><div class="stat"><span>Platform points</span><b>Virtual only</b></div></div>
+    <form id="match-form" class="admin-form">
+      <h3>Add a demo match</h3>
+      <label>Sport<select id="sport"><option>Football</option><option>Cricket</option><option>Tennis</option></select></label>
+      <label>Team / player A<input id="team-a" required maxlength="32" placeholder="Team A"></label>
+      <label>Team / player B<input id="team-b" required maxlength="32" placeholder="Team B"></label>
+      <label>Start time<input id="match-time" required placeholder="Today • 7:30 PM"></label>
+      <button class="primary" type="submit">Add match</button>
+    </form>
+    <p class="muted tiny">This demo admin panel is not protected by server authentication. Do not publish it as a real admin system.</p>
+  </section>
+</main>
+<footer>© 2026 SPORTX · Sports information and virtual predictions demo.</footer>
+<script src="app.js"></script>
+</body></html>
