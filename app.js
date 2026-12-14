@@ -4,7 +4,8 @@ const starterMatches=[
  {id:3,sport:"Tennis",a:"Player A",b:"Player B",time:"Tomorrow • 5:00 PM"},
  {id:4,sport:"Football",a:"Real Zaragoza",b:"Barcelona",time:"Tomorrow • 8:00 PM"}
 ];
-let matches=JSON.parse(localStorage.getItem("sportx_matches")||"null")||starterMatches;
+let matches=JSON.parse(localStorage.getItem("sportx_matches")||"null")||[];
+starterMatches.forEach(s=>{if(!matches.some(m=>m.id===s.id))matches.push(s)});
 let picks=JSON.parse(localStorage.getItem("sportx_picks")||"[]");
 let points=Number(localStorage.getItem("sportx_points")||1000);
 let activeFilter="All";
